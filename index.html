@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Éclat Fashion Blog</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-content">
+    <h1 id="main-title">Éclat Fashion Blog</h1>
+    <p class="subtitle">A stylish digital magazine about outfits, beauty and confidence</p>
+
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="trends.html">Trends</a>
+      <a href="game.html">Game</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h2>Discover Your Signature Style</h2>
+    <p id="intro-text">
+      Éclat is a modern fashion blog created for people who love elegant outfits,
+      practical styling tips and visual inspiration.
+    </p>
+
+    <button id="changeTextBtn">Change Text</button>
+    <button id="changeStyleBtn">Change Style</button>
+  </div>
+</section>
+
+<section class="block">
+  <h2>About Éclat</h2>
+  <p>
+    Our blog focuses on daily fashion inspiration, seasonal trends, accessories,
+    wardrobe basics and personal style. The website is interactive because users can
+    click buttons, open panels, change content, play with images and test a guessing game.
+  </p>
+</section>
+
+<section class="block">
+  <h2>jQuery Hide, Show and Toggle</h2>
+  <p id="fashion-paragraph">
+    Fashion is not only about clothes. It is a way to express personality, mood and confidence.
+  </p>
+
+  <button id="hideBtn">Hide</button>
+  <button id="showBtn">Show</button>
+  <button id="toggleBtn">Toggle</button>
+</section>
+
+<section class="block">
+  <h2>Fade Effects</h2>
+  <p>
+    This section demonstrates fadeIn, fadeOut and fadeToggle effects with a fashion image.
+  </p>
+
+  <img id="fadeImage" src="images/outfit1.jpg" alt="Fashion outfit">
+
+  <button id="fadeInBtn">Fade In</button>
+  <button id="fadeOutBtn">Fade Out</button>
+  <button id="fadeToggleBtn">Fade Toggle</button>
+</section>
+
+<section class="block">
+  <h2>Slide Panel: Fashion Tip</h2>
+  <p>
+    Click the button to open or close a style tip using slideToggle.
+  </p>
+
+  <button id="panelBtn">Open / Close Tip</button>
+
+  <div id="panel">
+    A strong outfit usually has three things: a clear silhouette, balanced colors and one accent detail.
+    For example, a simple black dress can look more expensive with structured shoes, a small bag and gold jewelry.
+  </div>
+</section>
+
+<section class="block">
+  <h2>DOM Manipulation: Style Checklist</h2>
+  <p>
+    This list can be changed dynamically. You can add items to the end, add items to the beginning,
+    or remove the last item.
+  </p>
+
+  <ul id="styleList">
+    <li>Classic blazer</li>
+    <li>White shirt</li>
+    <li>Minimal bag</li>
+  </ul>
+
+  <button id="appendBtn">Add Item</button>
+  <button id="prependBtn">Add Item to Top</button>
+  <button id="removeBtn">Remove Last Item</button>
+</section>
+
+<section class="block">
+  <h2>Change Image and Link Attributes</h2>
+  <p>
+    This block changes image src and link href using jQuery attr().
+  </p>
+
+  <img id="changeImage" src="images/bag1.jpg" alt="Fashion bag">
+
+  <button id="changeImageBtn">Change Bag to Shoes</button>
+
+  <p class="link-text">
+    Fashion source:
+    <a id="fashionLink" href="https://www.vogue.com" target="_blank">Visit Vogue</a>
+  </p>
+
+  <button id="changeLinkBtn">Change Link to ELLE</button>
+</section>
+
+<section class="block">
+  <h2>Current Date and Time</h2>
+  <p>
+    This button shows the current date and time using JavaScript.
+  </p>
+
+  <p id="dateTime">Date and time will appear here.</p>
+  <button id="dateBtn">Show Date and Time</button>
+</section>
+
+<footer>
+  <p>Created by: WRITE YOUR NAME HERE</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

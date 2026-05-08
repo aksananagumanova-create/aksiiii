@@ -1,0 +1,292 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background-color: #f7f1ec;
+  color: #2b2b2b;
+  line-height: 1.6;
+}
+
+header {
+  background: linear-gradient(rgba(20,20,20,0.75), rgba(20,20,20,0.75)), url("../images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 85px 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 52px;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  font-size: 19px;
+  color: #ead8cb;
+  margin-top: 10px;
+}
+
+nav {
+  margin-top: 28px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 12px 24px;
+  margin: 8px;
+  border: 1px solid white;
+  border-radius: 25px;
+  display: inline-block;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background-color: white;
+  color: #1f1f1f;
+}
+
+.hero {
+  min-height: 480px;
+  background: linear-gradient(rgba(255,245,240,0.78), rgba(255,245,240,0.78)), url("../images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero-box {
+  background-color: rgba(255,255,255,0.9);
+  max-width: 800px;
+  padding: 45px;
+  border-radius: 28px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.16);
+}
+
+.hero h2 {
+  font-size: 44px;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+.block {
+  width: 85%;
+  max-width: 1100px;
+  margin: 45px auto;
+  background-color: white;
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.block h2 {
+  margin-top: 0;
+  font-size: 31px;
+  color: #3a2b28;
+}
+
+button {
+  background-color: #1f1f1f;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  margin: 8px 6px 8px 0;
+  border-radius: 25px;
+  cursor: pointer;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #7b5e57;
+  transform: translateY(-2px);
+}
+
+img {
+  max-width: 100%;
+  border-radius: 20px;
+}
+
+#fadeImg,
+#imgChange,
+#big {
+  width: 370px;
+  height: 460px;
+  object-fit: cover;
+  display: block;
+  margin: 25px auto;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.18);
+}
+
+#panel {
+  display: none;
+  background-color: #f1ded2;
+  padding: 25px;
+  margin-top: 18px;
+  border-radius: 18px;
+  border-left: 6px solid #7b5e57;
+}
+
+ul {
+  background-color: #f8efe9;
+  padding: 22px 40px;
+  border-radius: 18px;
+}
+
+li {
+  margin: 8px 0;
+}
+
+#link {
+  color: #7b5e57;
+  font-weight: bold;
+}
+
+.gallery {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.small {
+  width: 180px;
+  height: 230px;
+  object-fit: cover;
+  margin: 10px;
+  cursor: pointer;
+  opacity: 0.8;
+  transition: 0.3s;
+}
+
+.small:hover {
+  opacity: 1;
+  transform: scale(1.06);
+}
+
+.title {
+  background-color: #1f1f1f;
+  color: white;
+  padding: 18px;
+  margin-top: 12px;
+  cursor: pointer;
+  border-radius: 14px;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.title:hover {
+  background-color: #7b5e57;
+}
+
+.content {
+  display: none;
+  background-color: #f3e3d8;
+  padding: 22px;
+  border-radius: 14px;
+  margin-top: 6px;
+}
+
+#box {
+  width: 110px;
+  height: 110px;
+  background-color: #7b5e57;
+  color: white;
+  position: relative;
+  border-radius: 18px;
+  margin: 25px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.area {
+  height: 210px;
+  background-color: #f1e5dc;
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  margin: 25px 0;
+}
+
+#ball {
+  width: 58px;
+  height: 58px;
+  background-color: #1f1f1f;
+  border-radius: 50%;
+  position: absolute;
+  top: 70px;
+  left: 0;
+}
+
+input,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin: 14px 0;
+  border: 1px solid #c8b8ae;
+  border-radius: 14px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+}
+
+textarea {
+  height: 130px;
+  resize: vertical;
+}
+
+#result,
+#formResult,
+#dateTime {
+  font-weight: bold;
+  margin-top: 18px;
+}
+
+footer {
+  background-color: #1f1f1f;
+  color: white;
+  text-align: center;
+  padding: 28px;
+  margin-top: 60px;
+}
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 36px;
+  }
+
+  .hero h2 {
+    font-size: 32px;
+  }
+
+  .block {
+    width: 92%;
+    padding: 25px;
+  }
+
+  #fadeImg,
+  #imgChange,
+  #big {
+    width: 100%;
+    height: auto;
+  }
+
+  .small {
+    width: 120px;
+    height: 160px;
+  }
+}

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fashion Trends</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-content">
+    <h1>Fashion Trends 2026</h1>
+    <p class="subtitle">Interactive style guide with gallery, accordion and animations</p>
+
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="trends.html">Trends</a>
+      <a href="game.html">Game</a>
+    </nav>
+  </div>
+</header>
+
+<section class="block">
+  <h2>Interactive Image Gallery</h2>
+  <p>
+    Click on any small image. The large image will change with a fade effect.
+  </p>
+
+  <div class="gallery">
+    <img class="thumb" src="images/outfit1.jpg" alt="Outfit 1">
+    <img class="thumb" src="images/outfit2.jpg" alt="Outfit 2">
+    <img class="thumb" src="images/outfit3.jpg" alt="Outfit 3">
+  </div>
+
+  <img id="largeImage" src="images/outfit1.jpg" alt="Large fashion image">
+</section>
+
+<section class="block">
+  <h2>Accordion Menu</h2>
+  <p>
+    Click on a trend name to open or close the description.
+  </p>
+
+  <div class="accordion-title">Quiet Luxury</div>
+  <div class="accordion-content">
+    Quiet luxury is about high-quality basics, neutral colors, clean cuts and minimal branding.
+    It looks elegant without being too loud.
+  </div>
+
+  <div class="accordion-title">Street Style</div>
+  <div class="accordion-content">
+    Street style combines comfort and individuality. Sneakers, denim, oversized jackets and unusual accessories
+    are often used in this trend.
+  </div>
+
+  <div class="accordion-title">Romantic Style</div>
+  <div class="accordion-content">
+    Romantic style includes soft colors, light fabrics, dresses, lace, bows and delicate details.
+    It creates a feminine and gentle image.
+  </div>
+
+  <div class="accordion-title">Evening Elegance</div>
+  <div class="accordion-content">
+    Evening elegance is based on refined fabrics, black dresses, satin, heels, jewelry and a polished hairstyle.
+  </div>
+</section>
+
+<section class="block">
+  <h2>Sorting Fashion Items</h2>
+  <p>
+    Click the button to sort the fashion items alphabetically.
+  </p>
+
+  <ul id="sortableList">
+    <li>Dress</li>
+    <li>Blazer</li>
+    <li>Bag</li>
+    <li>Shoes</li>
+    <li>Coat</li>
+    <li>Scarf</li>
+  </ul>
+
+  <button id="sortBtn">Sort A-Z</button>
+</section>
+
+<section class="block">
+  <h2>Animated Fashion Box</h2>
+  <p>
+    These buttons demonstrate the jQuery animate() method.
+  </p>
+
+  <div id="animateBox">Éclat</div>
+
+  <button id="animateBtn">Increase and Move</button>
+  <button id="stepAnimateBtn">Step Animation</button>
+  <button id="comboAnimateBtn">Combined Animation</button>
+  <button id="resetBoxBtn">Reset Box</button>
+</section>
+
+<section class="block">
+  <h2>Bouncing Ball Animation</h2>
+  <p>
+    This ball moves across the screen and bounces back.
+  </p>
+
+  <div class="ball-area">
+    <div id="ball"></div>
+  </div>
+
+  <button id="bounceBtn">Start Bouncing Ball</button>
+</section>
+
+<footer>
+  <p>Created by: WRITE YOUR NAME HERE</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

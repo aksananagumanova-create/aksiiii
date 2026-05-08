@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fashion Game</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-content">
+    <h1>Fashion Guessing Game</h1>
+    <p class="subtitle">A small interactive game using variables, random number and control flow</p>
+
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="trends.html">Trends</a>
+      <a href="game.html">Game</a>
+    </nav>
+  </div>
+</header>
+
+<section class="block">
+  <h2>Guess the Secret Number</h2>
+  <p>
+    Guess a number from 1 to 10. If your answer is correct, you find the hidden fashion item.
+  </p>
+
+  <input type="number" id="guessInput" placeholder="Enter number from 1 to 10">
+  <button id="guessBtn">Check Answer</button>
+  <button id="restartBtn">Restart Game</button>
+
+  <p id="gameResult">Your result will appear here.</p>
+</section>
+
+<section class="block">
+  <h2>Fashion Contact Form</h2>
+  <p>
+    This form demonstrates basic validation. All fields must be completed and the email must include @.
+  </p>
+
+  <form id="contactForm">
+    <input type="text" id="nameInput" placeholder="Your name">
+    <input type="email" id="emailInput" placeholder="Your email">
+    <textarea id="messageInput" placeholder="Write your fashion question"></textarea>
+    <button type="submit">Submit</button>
+  </form>
+
+  <p id="formResult"></p>
+</section>
+
+<section class="block">
+  <h2>Change Background Color</h2>
+  <p>
+    Click a button to change the page background color.
+  </p>
+
+  <button class="colorBtn" data-color="#f8e8e8">Pink</button>
+  <button class="colorBtn" data-color="#f4efe7">Beige</button>
+  <button class="colorBtn" data-color="#e9eef5">Blue</button>
+  <button class="colorBtn" data-color="#f7f1ec">Default</button>
+</section>
+
+<section class="block">
+  <h2>Mini Explanation</h2>
+  <p>
+    This page uses JavaScript variables, random number generation, if/else conditions,
+    form input values and jQuery click/submit events.
+  </p>
+</section>
+
+<footer>
+  <p>Created by: WRITE YOUR NAME HERE</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
